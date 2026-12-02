@@ -1,7 +1,6 @@
 import React, { useState } from 'react';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import {
-  faDatabase,
   faArrowRight,
   faCheck,
   faCode,
@@ -15,6 +14,7 @@ import {
   faLink,
 } from '@fortawesome/free-solid-svg-icons';
 import { TEMPLATES } from '../utils/templates';
+import { BrandLogo } from './BrandLogo';
 
 interface LandingPageProps {
   onLaunchApp: (initialDraft?: string) => void;
@@ -30,9 +30,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onLaunchApp }) => {
       <header className="sticky top-0 z-40 border-b border-slate-200 bg-white/95 backdrop-blur-md shadow-2xs">
         <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
           <div className="flex items-center gap-2.5 sm:gap-3">
-            <div className="flex h-8 w-8 sm:h-9 sm:w-9 items-center justify-center rounded-lg bg-green-600 text-white shadow-xs">
-              <FontAwesomeIcon icon={faDatabase} className="text-sm" />
-            </div>
+            <BrandLogo className="h-8 w-8 sm:h-9 sm:w-9 shrink-0 rounded-lg shadow-xs" />
             <span className="text-base sm:text-lg font-bold tracking-tight text-slate-900">
               Text2ERD
             </span>
@@ -457,7 +455,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onLaunchApp }) => {
       <footer className="border-t border-slate-200 bg-white py-6 text-xs text-slate-500">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-3">
           <div className="flex items-center gap-2">
-            <FontAwesomeIcon icon={faDatabase} className="text-green-600 text-xs" />
+            <BrandLogo className="h-5 w-5 shrink-0 rounded-sm" />
             <span className="font-semibold text-slate-800">Text2ERD</span>
             <span>— Free Online Database Schema Drafting</span>
           </div>

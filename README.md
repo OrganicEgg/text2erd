@@ -1,4 +1,8 @@
-# ⚡ Text2ERD
+<p align="left">
+  <img src="frontend/public/logo.svg" alt="Text2ERD" height="52" />
+</p>
+
+# Text2ERD
 
 > **Draft database tables in plain text. Watch them turn into an interactive, draggable Entity-Relationship Diagram. Link relationships with a click, export clean SQL, and walk away. No accounts, no paywalls, zero friction.**
 

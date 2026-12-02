@@ -1,7 +1,6 @@
 import React from 'react';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import {
-  faDatabase,
   faPlus,
   faTableCells,
   faFileImport,
@@ -17,6 +16,7 @@ import {
   faMagnifyingGlass,
   faImage,
 } from '@fortawesome/free-solid-svg-icons';
+import { BrandLogo } from './BrandLogo';
 
 interface NavbarProps {
   onAddTable: () => void;
@@ -86,9 +86,7 @@ export const Navbar: React.FC<NavbarProps> = ({
             className="flex items-center gap-2 cursor-pointer group truncate"
             title="Text2ERD Home"
           >
-            <div className="flex h-7 w-7 sm:h-8 sm:w-8 items-center justify-center rounded-lg bg-green-600 text-white shadow-sm group-hover:bg-green-700 transition-colors shrink-0">
-              <FontAwesomeIcon icon={faDatabase} className="text-xs sm:text-sm" />
-            </div>
+            <BrandLogo className="h-7 w-7 sm:h-8 sm:w-8 shrink-0 rounded-lg shadow-sm transition-transform group-hover:scale-105" />
             <span className="text-xs sm:text-sm font-bold tracking-tight text-slate-900 group-hover:text-green-700 transition-colors truncate">
               Text2ERD
             </span>
