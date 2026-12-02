@@ -1,13 +1,10 @@
-import React, { useId } from 'react';
+import React from 'react';
 
 interface BrandLogoProps {
   className?: string;
 }
 
 export const BrandLogo: React.FC<BrandLogoProps> = ({ className = 'h-8 w-8' }) => {
-  const uid = useId().replace(/:/g, '');
-  const bgId = `t2e-bg-${uid}`;
-
   return (
     <svg
       xmlns="http://www.w3.org/2000/svg"
@@ -16,14 +13,7 @@ export const BrandLogo: React.FC<BrandLogoProps> = ({ className = 'h-8 w-8' }) =
       className={className}
       aria-hidden="true"
     >
-      <defs>
-        <linearGradient id={bgId} x1="6" y1="4" x2="58" y2="60" gradientUnits="userSpaceOnUse">
-          <stop offset="0%" stopColor="#10B981" />
-          <stop offset="100%" stopColor="#059669" />
-        </linearGradient>
-      </defs>
-
-      <rect x="2" y="2" width="60" height="60" rx="15" fill={`url(#${bgId})`} />
+      <rect x="2" y="2" width="60" height="60" rx="15" fill="var(--color-green-600, #16a34a)" />
       <rect
         x="2.75"
         y="2.75"
@@ -31,7 +21,7 @@ export const BrandLogo: React.FC<BrandLogoProps> = ({ className = 'h-8 w-8' }) =
         height="58.5"
         rx="14.25"
         stroke="#FFFFFF"
-        strokeOpacity="0.22"
+        strokeOpacity="0.2"
         strokeWidth="1.5"
       />
 

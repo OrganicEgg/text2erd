@@ -1,14 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
-  <defs>
-    <linearGradient id="t2e-bg" x1="6" y1="4" x2="58" y2="60" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#10B981" />
-      <stop offset="100%" stop-color="#059669" />
-    </linearGradient>
-  </defs>
-
-  <!-- Vibrant emerald-green rounded app icon container -->
-  <rect x="2" y="2" width="60" height="60" rx="15" fill="url(#t2e-bg)" />
-  <rect x="2.75" y="2.75" width="58.5" height="58.5" rx="14.25" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1.5" />
+  <!-- Site green-600 rounded app icon container -->
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="#16A34A" />
+  <rect x="2.75" y="2.75" width="58.5" height="58.5" rx="14.25" stroke="#FFFFFF" stroke-opacity="0.2" stroke-width="1.5" />
 
   <!-- Crisp white plain-text shorthand lines -->
   <rect x="10" y="18.7" width="10" height="2.6" rx="1.3" fill="#FFFFFF" fill-opacity="0.92" />
